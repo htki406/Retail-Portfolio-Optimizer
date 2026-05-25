@@ -1,0 +1,7 @@
+joblib
+jpholiday
+matplotlib
+numpy
+pandas
+QuantLib
+xlrd

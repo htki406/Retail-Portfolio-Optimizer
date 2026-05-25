@@ -1,0 +1,7 @@
+# 仮想環境ディレクトリの除外
+.venv/
+venv/
+
+# Pythonのキャッシュファイル
+__pycache__/
+*.pyc
